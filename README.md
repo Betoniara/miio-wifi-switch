@@ -4,7 +4,7 @@ Skrypt przełącza urządzenie Xiaomi lub Yeelight do innej sieci WiFi bez reset
 
 Wysyła przez sieć lokalną polecenie `miIO.config_router` z nową nazwą sieci i hasłem. Urządzenie musi działać i być dostępne w obecnej sieci.
 
-> **Potwierdzone:** przełączenie poleceniem `miIO.config_router` zadziałało na `yeelink.light.ceiling15` (firmware 23). Inne modele nie były sprawdzone i mogą polecenia nie przyjąć.
+Sprawdzone na lampie `yeelink.light.ceiling15` (firmware 23).
 
 ## Wymagania
 
